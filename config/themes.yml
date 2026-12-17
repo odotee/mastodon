@@ -22,3 +22,19 @@ tangerineui-lagoon:
   path: styles/tangerineui-lagoon.scss
 tangerineui-granite:
   path: styles/tangerineui-granite.scss
+mastodon-refined:
+  path: styles/mastodon-refined.scss
+  colors:
+    - indigo
+    - lime
+    - pink
+    - orange
+    - cyan
+mastodon-refined-wide:
+  path: styles/mastodon-refined-wide.scss
+  colors:
+    - indigo
+    - lime
+    - pink
+    - orange
+    - cyan
