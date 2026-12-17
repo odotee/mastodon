@@ -12,3 +12,13 @@ mastodon-bird-ui-accessible:
   path: styles/mastodon-bird-ui-accessible.scss
 mastodon-bird-ui-accessible-plus:
   path: styles/mastodon-bird-ui-accessible-plus.scss
+tangerineui:
+  path: styles/tangerineui.scss
+tangerineui-purple:
+  path: styles/tangerineui-purple.scss
+tangerineui-cherry:
+  path: styles/tangerineui-cherry.scss
+tangerineui-lagoon:
+  path: styles/tangerineui-lagoon.scss
+tangerineui-granite:
+  path: styles/tangerineui-granite.scss
