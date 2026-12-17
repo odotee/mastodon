@@ -2533,6 +2533,11 @@ en:
     mastodon-bird-ui-accessible: Mastodon Bird UI (Ultra accessible)
     mastodon-bird-ui-accessible-plus: Mastodon Bird UI (Ultra accessible Plus+)
     mastodon-bird-ui-auto: Mastodon Bird UI
+    tangerineui: Tangerine Neue
+    tangerineui-cherry: Tangerine Neue (Cherry)
+    tangerineui-granite: Tangerine Neue (Granite)
+    tangerineui-lagoon: Tangerine Neue (Lagoon)
+    tangerineui-purple: Tangerine Neue (Purple)
   time:
     formats:
       default: "%b %d, %Y, %H:%M"
