@@ -2397,6 +2397,9 @@ fi:
     title: Palvelimen %{domain} käyttöehdot muuttuvat
   themes:
     default: Mastodon
+    mastodon-bird-ui-accessible: Mastodon Bird UI (saavutettava)
+    mastodon-bird-ui-accessible-plus: Mastodon Bird UI (saavutettava Plus)
+    mastodon-bird-ui-auto: Mastodon Bird UI
   time:
     formats:
       default: "%-d.%-m.%Y klo %-H.%M"
