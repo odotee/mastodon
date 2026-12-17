@@ -6,3 +6,9 @@ default:
     - pink
     - orange
     - cyan
+mastodon-bird-ui-auto:
+  path: styles/mastodon-bird-ui-auto.scss
+mastodon-bird-ui-accessible:
+  path: styles/mastodon-bird-ui-accessible.scss
+mastodon-bird-ui-accessible-plus:
+  path: styles/mastodon-bird-ui-accessible-plus.scss
